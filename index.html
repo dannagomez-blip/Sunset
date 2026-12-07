@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun Set Studios</title>
+    <!-- Google Fonts: Syne y DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+      if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+      window.scrollTo(0, 0);
+      if (location.hash) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+    </script>
+</head>
+<body class="ss-loading">
+
+  <!-- PRELOADER CON EL VIDEO DEL LOGO -->
+  <div id="ss-preloader" aria-label="Cargando presentación">
+    <video id="ss-preloader-video" autoplay muted playsinline preload="auto">
+      <source src="VID/logo sunset formato horizontal.mp4" type="video/mp4">
+      Tu navegador no soporta video HTML5.
+    </video>
+    <button type="button" id="ss-skip-preloader" class="ss-preloader-skip-btn" aria-label="Saltar presentación">Saltar ›</button>
+    <button type="button" id="ss-fallback-btn" class="ss-preloader-fallback-btn" aria-label="Entrar a la página">Toca para entrar ↓</button>
+  </div>
+
+  <!-- FONDO DINÁMICO ATARDECER -->
+  <div id="ss-bg-sunset" aria-hidden="true">
+    <div class="ss-sky-gradient"></div>
+    <div class="ss-sun-container">
+      <div class="ss-sun"></div>
+      <div class="ss-sun-halo"></div>
+    </div>
+    <div class="ss-mountains-silhouette"></div>
+    <div class="ss-stars-container">
+      <span class="ss-star" style="top: 10%; left: 15%;"></span>
+      <span class="ss-star" style="top: 22%; left: 82%;"></span>
+      <span class="ss-star" style="top: 15%; left: 50%;"></span>
+      <span class="ss-star" style="top: 30%; left: 35%;"></span>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="ss-navbar">
+    <a href="index.html" class="ss-back-fragmento">← Volver a FRAGMENTO</a>
+    <input type="checkbox" id="ss-menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <label for="ss-menu-toggle" class="ss-hamburger" role="button" tabindex="0">
+      <span class="ss-bar"></span>
+      <span class="ss-bar"></span>
+      <span class="ss-bar"></span>
+    </label>
+    <label for="ss-menu-toggle" class="ss-overlay" aria-hidden="true"></label>
+    <div class="ss-drawer">
+      <span class="ss-drawer-tag">// SUN SET STUDIOS</span>
+      <div class="ss-drawer-links">
+        <a href="#ss-hero">INICIO</a>
+        <a href="#ss-reel">REEL CREATIVO</a>
+        <a href="#ss-equipo">EQUIPO</a>
+        <a href="#ss-manifiesto">MANIFIESTO</a>
+        <a href="index.html">← Volver a FRAGMENTO</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="ss-main">
+
+    <!-- 01. HERO -->
+    <section id="ss-hero" class="ss-section ss-hero-section">
+      <div class="ss-hero-container">
+        <div class="ss-hero-text">
+          <span class="ss-badge">Productora de FRAGMENTO</span>
+          <h1 class="ss-title">SUN SET STUDIOS</h1>
+          <p class="ss-subtitle">Detrás de cada fragmento hay un equipo multidisciplinario comprometido con la narración transmedia de alto impacto.</p>
+          <div class="ss-hero-actions">
+            <a href="#ss-equipo" class="ss-btn-primary">Conoce al equipo ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. REEL CREATIVO -->
+    <section id="ss-reel" class="ss-section ss-reel-section">
+      <div class="ss-section-header">
+        <span class="ss-tag-line">// ARCHIVO VISUAL</span>
+        <h2>Detrás de cámaras & proceso</h2>
+      </div>
+      <div class="ss-cinema-frame">
+        <div class="ss-video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/LINK_DE_TU_REEL" title="Reel Productora Sun Set Studios" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="ss-video-fallback">
+        <a href="https://www.youtube.com/watch?v=LINK_DE_TU_REEL" target="_blank" rel="noopener">Ver en YouTube ↗</a>
+      </div>
+    </section>
+
+    <!-- 03. EQUIPO CREATIVO (ZIGZAG) -->
+    <section id="ss-equipo" class="ss-section ss-team-section">
+      <div class="ss-section-header">
+        <span class="ss-tag-line">// TALENTO & VISIÓN</span>
+        <h2>Equipo Creativo</h2>
+      </div>
+
+      <div class="ss-team-list">
+
+        <!-- MIEMBRO 01 -->
+        <article class="ss-member-row ss-reveal" data-member-name="Samara Pinzón" data-member-role="Dirección" data-member-cargo="Dirección" data-member-motto="&ldquo;Dar forma a lo que aún no existe.&rdquo;" data-member-desc="Responsable de la dirección general y creativa del proyecto transmedia: guía la visión conceptual y narrativa y cuida la cohesión estética y el sentido social de la campaña." data-member-skills='["Dirección", "Guion", "Conceptualización"]'>
+          <div class="ss-member-media">
+            <div class="ss-photo-frame">
+              <img src="IMG/sam 1.jpg" alt="Samara Pinzón" loading="lazy">
+              <!-- VISOR DE CÁMARA EN LA FOTO ILUMINADA -->
+              <div class="ss-viewfinder" aria-hidden="true">
+                <div class="ss-vf-corner ss-vf-tl"></div>
+                <div class="ss-vf-corner ss-vf-tr"></div>
+                <div class="ss-vf-corner ss-vf-bl"></div>
+                <div class="ss-vf-corner ss-vf-br"></div>
+                <div class="ss-vf-top-bar">
+                  <div class="ss-vf-rec-group">
+                    <span class="ss-vf-rec-dot"></span>
+                    <span class="ss-vf-rec-text">REC</span>
+                  </div>
+                  <div class="ss-vf-time">00:00:00</div>
+                </div>
+              </div>
+            </div>
+            <div class="ss-role-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            </div>
+          </div>
+          <div class="ss-member-info">
+            <span class="ss-watermark">DIRECCIÓN</span>
+            <div class="ss-name-container">
+              <h3 class="ss-name">Samara Pinzón</h3>
+              <div class="ss-name-line"></div>
+            </div>
+            <p class="ss-motto">&ldquo;Dar forma a lo que aún no existe.&rdquo;</p>
+            <p class="ss-desc">Responsable de la dirección general y creativa del proyecto transmedia: guía la visión conceptual y narrativa y cuida la cohesión estética y el sentido social de la campaña.</p>
+            <div class="ss-skills-tags">
+              <span>Dirección</span>
+              <span>Guion</span>
+              <span>Conceptualización</span>
+            </div>
+            <div class="ss-member-links">
+  <a href="https://www.instagram.com/samara.lsp?fqnt=MWw4a3ptbjIwc2FhdQ==" class="ss-member-link" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+          </div>
+        </article>
+
+        <!-- MIEMBRO 02 -->
+        <article class="ss-member-row ss-reverse ss-reveal" data-member-name="Danna Gomez" data-member-role="Producción" data-member-cargo="Producción" data-member-motto="&ldquo;Que cada idea llegue a buen puerto.&rdquo;" data-member-desc="Encargada de la producción general y la planeación logística: gestiona recursos y coordina alianzas estratégicas para materializar con éxito cada una de las fases del proyecto." data-member-skills='["Producción", "Logística", "Gestión"]'>
+          <div class="ss-member-media">
+            <div class="ss-photo-frame">
+              <img src="IMG/danna 1.jpg" alt="Danna Gomez" loading="lazy">
+              <!-- VISOR DE CÁMARA EN LA FOTO ILUMINADA -->
+              <div class="ss-viewfinder" aria-hidden="true">
+                <div class="ss-vf-corner ss-vf-tl"></div>
+                <div class="ss-vf-corner ss-vf-tr"></div>
+                <div class="ss-vf-corner ss-vf-bl"></div>
+                <div class="ss-vf-corner ss-vf-br"></div>
+                <div class="ss-vf-top-bar">
+                  <div class="ss-vf-rec-group">
+                    <span class="ss-vf-rec-dot"></span>
+                    <span class="ss-vf-rec-text">REC</span>
+                  </div>
+                  <div class="ss-vf-time">00:00:00</div>
+                </div>
+              </div>
+            </div>
+            <div class="ss-role-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+            </div>
+          </div>
+          <div class="ss-member-info">
+            <span class="ss-watermark">PRODUCCIÓN</span>
+            <div class="ss-name-container">
+              <h3 class="ss-name">Danna Gomez</h3>
+              <div class="ss-name-line"></div>
+            </div>
+            <p class="ss-motto">&ldquo;Que cada idea llegue a buen puerto.&rdquo;</p>
+            <p class="ss-desc">Encargada de la producción general y la planeación logística: gestiona recursos y coordina alianzas estratégicas para materializar con éxito cada una de las fases del proyecto.</p>
+            <div class="ss-skills-tags">
+              <span>Producción</span>
+              <span>Logística</span>
+              <span>Gestión</span>
+            </div>
+           <div class="ss-member-links">
+  <a href="https://www.instagram.com/dannatv__?evlk=dnE3d2V0dmZ5N3dr" class="ss-member-link" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+          </div>
+        </article>
+
+        <!-- MIEMBRO 03 -->
+        <article class="ss-member-row ss-reveal" data-member-name="Dulce Burgos" data-member-role="Arte" data-member-cargo="Arte" data-member-motto="&ldquo;Cada color cuenta una historia.&rdquo;" data-member-desc="A cargo de la dirección de arte y el diseño estético: define la identidad visual y la paleta de colores que caracteriza el universo narrativo de la producción." data-member-skills='["Dirección de Arte", "Ilustración", "Identidad Visual"]'>
+          <div class="ss-member-media">
+            <div class="ss-photo-frame">
+              <img src="IMG/dulce 1.jpg" alt="Dulce Burgos" loading="lazy">
+              <!-- VISOR DE CÁMARA EN LA FOTO ILUMINADA -->
+              <div class="ss-viewfinder" aria-hidden="true">
+                <div class="ss-vf-corner ss-vf-tl"></div>
+                <div class="ss-vf-corner ss-vf-tr"></div>
+                <div class="ss-vf-corner ss-vf-bl"></div>
+                <div class="ss-vf-corner ss-vf-br"></div>
+                <div class="ss-vf-top-bar">
+                  <div class="ss-vf-rec-group">
+                    <span class="ss-vf-rec-dot"></span>
+                    <span class="ss-vf-rec-text">REC</span>
+                  </div>
+                  <div class="ss-vf-time">00:00:00</div>
+                </div>
+              </div>
+            </div>
+            <div class="ss-role-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+          </div>
+          <div class="ss-member-info">
+            <span class="ss-watermark">ARTE</span>
+            <div class="ss-name-container">
+              <h3 class="ss-name">Dulce Burgos</h3>
+              <div class="ss-name-line"></div>
+            </div>
+            <p class="ss-motto">&ldquo;Cada color cuenta una historia.&rdquo;</p>
+            <p class="ss-desc">A cargo de la dirección de arte y el diseño estético: define la identidad visual y la paleta de colores que caracteriza el universo narrativo de la producción.</p>
+            <div class="ss-skills-tags">
+              <span>Dirección de Arte</span>
+              <span>Ilustración</span>
+              <span>Identidad Visual</span>
+            </div>
+          <div class="ss-member-links">
+  <a href="https://www.instagram.com/dul_2710?gwpx=MXVneTJhOW5xcWd4NA==" class="ss-member-link" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+          </div>
+        </article>
+
+        <!-- MIEMBRO 04 -->
+        <article class="ss-member-row ss-reverse ss-reveal" data-member-name="David Forero" data-member-role="Fotografía y Montaje" data-member-cargo="Fotografía y Montaje" data-member-motto="&ldquo;El ritmo está en el corte.&rdquo;" data-member-desc="Especializado en el tratamiento visual de piezas audiovisuales: lidera el ritmo de montaje y la captura fotográfica orientada a plataformas digitales." data-member-skills='["Montaje", "Fotografía", "Postproducción"]'>
+          <div class="ss-member-media">
+            <div class="ss-photo-frame">
+              <img src="IMG/david 1.png" alt="David Forero" loading="lazy">
+              <!-- VISOR DE CÁMARA EN LA FOTO ILUMINADA -->
+              <div class="ss-viewfinder" aria-hidden="true">
+                <div class="ss-vf-corner ss-vf-tl"></div>
+                <div class="ss-vf-corner ss-vf-tr"></div>
+                <div class="ss-vf-corner ss-vf-bl"></div>
+                <div class="ss-vf-corner ss-vf-br"></div>
+                <div class="ss-vf-top-bar">
+                  <div class="ss-vf-rec-group">
+                    <span class="ss-vf-rec-dot"></span>
+                    <span class="ss-vf-rec-text">REC</span>
+                  </div>
+                  <div class="ss-vf-time">00:00:00</div>
+                </div>
+              </div>
+            </div>
+            <div class="ss-role-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10v6"/><path d="M21 6H3a1 1 0 00-1 1v10a1 1 0 001 1h18a1 1 0 001-1V7a1 1 0 00-1-1z"/><line x1="6" y1="12" x2="18" y2="12"/></svg>
+            </div>
+          </div>
+          <div class="ss-member-info">
+            <span class="ss-watermark">MONTAJE</span>
+            <div class="ss-name-container">
+              <h3 class="ss-name">David Forero</h3>
+              <div class="ss-name-line"></div>
+            </div>
+            <p class="ss-motto">&ldquo;El ritmo está en el corte.&rdquo;</p>
+            <p class="ss-desc">Especializado en el tratamiento visual de piezas audiovisuales: lidera el ritmo de montaje y la captura fotográfica orientada a plataformas digitales.</p>
+            <div class="ss-skills-tags">
+              <span>Montaje</span>
+              <span>Fotografía</span>
+              <span>Postproducción</span>
+            </div>
+           <div class="ss-member-links">
+  <a href="https://www.instagram.com/d.dcarvajal25?knvt=MWp3MnA4Mnhyc2JscQ%3D%3D&utm_source=qr" class="ss-member-link" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+          </div>
+        </article>
+
+        <!-- MIEMBRO 05 -->
+        <article class="ss-member-row ss-reveal" data-member-name="Valentina Cruz" data-member-role="Sonido y Maquillaje" data-member-cargo="Sonido y Maquillaje" data-member-motto="&ldquo;Lo que se escucha, se siente.&rdquo;" data-member-desc="Encargada del diseño sonoro y la caracterización visual: crea la atmósfera auditiva, la mezcla de audio y el maquillaje artístico para los personajes en escena." data-member-skills='["Sonido Directo", "Diseño Sonoro", "Maquillaje FX"]'>
+          <div class="ss-member-media">
+            <div class="ss-photo-frame">
+              <img src="IMG/valentina 1.jpg" alt="Valentina Cruz" loading="lazy">
+              <!-- VISOR DE CÁMARA EN LA FOTO ILUMINADA -->
+              <div class="ss-viewfinder" aria-hidden="true">
+                <div class="ss-vf-corner ss-vf-tl"></div>
+                <div class="ss-vf-corner ss-vf-tr"></div>
+                <div class="ss-vf-corner ss-vf-bl"></div>
+                <div class="ss-vf-corner ss-vf-br"></div>
+                <div class="ss-vf-top-bar">
+                  <div class="ss-vf-rec-group">
+                    <span class="ss-vf-rec-dot"></span>
+                    <span class="ss-vf-rec-text">REC</span>
+                  </div>
+                  <div class="ss-vf-time">00:00:00</div>
+                </div>
+              </div>
+            </div>
+            <div class="ss-role-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+          </div>
+          <div class="ss-member-info">
+            <span class="ss-watermark">SONIDO</span>
+            <div class="ss-name-container">
+              <h3 class="ss-name">Valentina Cruz</h3>
+              <div class="ss-name-line"></div>
+            </div>
+            <p class="ss-motto">&ldquo;Lo que se escucha, se siente.&rdquo;</p>
+            <p class="ss-desc">Encargada del diseño sonoro y la caracterización visual: crea la atmósfera auditiva, la mezcla de audio y el maquillaje artístico para los personajes en escena.</p>
+            <div class="ss-skills-tags">
+              <span>Sonido Directo</span>
+              <span>Diseño Sonoro</span>
+              <span>Maquillaje FX</span>
+            </div>
+        <div class="ss-member-links">
+  <a href="https://www.instagram.com/valcruz.m?knvt=YWgzYndxeHNlM3Bw&utm_source=qr" class="ss-member-link" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 04. DETRÁS DE CÁMARAS (TIRA DE PELÍCULA / FILM STRIP) -->
+    <section class="ss-section ss-group-section ss-reveal">
+      <div class="ss-section-header" style="text-align: center; margin-bottom: 40px;">
+        <span class="ss-tag-line">// DETRÁS DE CÁMARAS</span>
+        <h2 class="ss-film-title">
+          <span class="ss-ft-line1">PROCESO EN RODAJE,</span>
+          <span class="ss-ft-line2">DETRÁS DE CÁMARAS</span>
+        </h2>
+      </div>
+      <div class="ss-filmstrip-viewport" aria-label="Cinta continua detrás de cámaras de Sun Set Studios y FRAGMENTO">
+        <div class="ss-filmstrip-track">
+          <!-- BLOQUE 1 (7 FOTOGRAMAS ORIGINALES) -->
+          <div class="ss-frame ss-frame-group" data-label="▸01 RODAJE" data-index="0">
+            <img src="IMG/Detras de camaras.jpg" alt="Detrás de cámaras del equipo de Sun Set Studios en rodaje" loading="lazy" width="400" height="500">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸02 SET" data-index="1">
+            <img src="IMG/Detras de camaras 1.jpg" alt="Samara Pinzón en set de grabación" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸03 PRODUCCIÓN" data-index="2">
+            <img src="IMG/Detras de camaras 2.jpg" alt="Danna Gomez en proceso de producción" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-group" data-label="▸04 EQUIPO" data-index="3">
+            <img src="IMG/Detras de camaras 3.jpg" alt="Equipo técnico de Sun Set Studios" loading="lazy" width="400" height="500">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸05 ARTE" data-index="4">
+            <img src="IMG/Detras de camaras 4.jpg" alt="Dulce Burgos en dirección de arte" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸06 CÁMARA" data-index="5">
+            <img src="IMG/Detras de camaras 5.jpg" alt="David Forero en captura y montaje" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸07 CLIP" data-index="6">
+            <video autoplay muted loop playsinline preload="auto" width="360" height="480" aria-label="Clip detrás de cámaras de Sun Set Studios">
+              <source src="VID/Detras de camaras 1.mp4" type="video/mp4">
+            </video>
+            <div class="ss-frame-veil"></div>
+          </div>
+
+          <!-- BLOQUE 2 (DUPLICADO EXACTO PARA BUCLE CONTINUO) -->
+          <div class="ss-frame ss-frame-group" data-label="▸08 RODAJE" data-index="0" aria-hidden="true">
+            <img src="IMG/Detras de camaras 6.jpg" alt="" loading="lazy" width="400" height="500">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸09 SET" data-index="1" aria-hidden="true">
+            <img src="IMG/Detras de camaras 7.jpg" alt="" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸10 PRODUCCIÓN" data-index="2" aria-hidden="true">
+            <img src="IMG/Detras de camaras 8.jpg" alt="" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-group" data-label="▸11 EQUIPO" data-index="3" aria-hidden="true">
+            <img src="IMG/Detras de camaras 9.jpg" alt="" loading="lazy" width="400" height="500">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸12 ARTE" data-index="4" aria-hidden="true">
+            <img src="IMG/Detras de camaras 10.jpg" alt="" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸13 CÁMARA" data-index="5" aria-hidden="true">
+            <img src="IMG/Detras de camaras 11.jpg" alt="" loading="lazy" width="360" height="480">
+            <div class="ss-frame-veil"></div>
+          </div>
+          <div class="ss-frame ss-frame-portrait" data-label="▸14 CLIP" data-index="6" aria-hidden="true">
+            <video autoplay muted loop playsinline preload="auto" width="360" height="480">
+              <source src="VID/Detras de camaras 2.mp4" type="video/mp4">
+            </video>
+            <div class="ss-frame-veil"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. MANIFIESTO -->
+    <section id="ss-manifiesto" class="ss-section ss-manifesto-section">
+      <div class="ss-manifesto-content">
+        <span class="ss-tag-line" style="text-align: center;">// MANIFIESTO</span>
+        <h2 class="ss-manifesto-title">Nuestra Filosofía</h2>
+        <p class="ss-manifesto-text" id="ss-manifesto-statement">No solo creamos contenido audiovisual; construimos universos narrativos que conectan con realidades complejas, desafiando los formatos tradicionales a través del diseño, la interacción y la empatía.</p>
+      </div>
+
+      <div class="ss-pillars-grid">
+        <div class="ss-pillar-col ss-reveal">
+          <span class="ss-pillar-num">01</span>
+          <h3 class="ss-pillar-title">DISEÑO</h3>
+          <div class="ss-pillar-line"></div>
+          <p class="ss-pillar-desc">Cada imagen tiene intención.</p>
+        </div>
+        <div class="ss-pillar-col ss-reveal">
+          <span class="ss-pillar-num">02</span>
+          <h3 class="ss-pillar-title">INTERACCIÓN</h3>
+          <div class="ss-pillar-line"></div>
+          <p class="ss-pillar-desc">El público no mira: participa.</p>
+        </div>
+        <div class="ss-pillar-col ss-reveal">
+          <span class="ss-pillar-num">03</span>
+          <h3 class="ss-pillar-title">EMPATÍA</h3>
+          <div class="ss-pillar-line"></div>
+          <p class="ss-pillar-desc">Historias que se sienten reales.</p>
+        </div>
+      </div>
+      <div class="ss-horizon-line" aria-hidden="true"></div>
+    </section>
+
+    <!-- 06. HERRAMIENTAS & TECNOLOGÍA -->
+    <section class="ss-section ss-tools-section ss-reveal">
+      <div class="ss-section-header">
+        <span class="ss-tag-line">// STACK TÉCNICO</span>
+        <h2>Herramientas & Tecnología</h2>
+      </div>
+      <div class="ss-tools-grid">
+        <a href="https://www.adobe.com/products/aftereffects.html" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar After Effects (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/After Efects.png" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">After Effects</span>
+        </a>
+        <a href="https://www.adobe.com/products/photoshop.html" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar Photoshop (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/Photoshop.webp" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">Photoshop</span>
+        </a>
+        <a href="https://www.adobe.com/products/illustrator.html" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar Illustrator (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/Illustrator.webp" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">Illustrator</span>
+        </a>
+        <a href="https://www.adobe.com/products/premiere.html" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar Premiere Pro (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/Premiere.webp" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">Premiere Pro</span>
+        </a>
+        <a href="https://www.figma.com/downloads/" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar Figma (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/Figma.png" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">Figma</span>
+        </a>
+        <a href="https://code.visualstudio.com/download" class="ss-tool-tag" target="_blank" rel="noopener noreferrer" aria-label="Descargar Visual Studio Code (se abre en una pestaña nueva)">
+          <span class="ss-tool-logo"><img src="IMG/Visual code.webp" alt="" loading="lazy"></span>
+          <span class="ss-tool-name">HTML5 · CSS3 · JS</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="ss-footer">
+    <div class="ss-footer-content">
+      <!-- 1. Logo SUN SET STUDIOS -->
+      <span class="ss-footer-logo">SUN SET STUDIOS</span>
+
+      <!-- 2. Línea monospace y frase corta -->
+      <span class="ss-tag-line" style="margin-bottom: 0;">// CONTACTO</span>
+      <p class="ss-footer-contact-phrase">¿Tienes un proyecto en mente? Hablemos.</p>
+
+      <!-- 3. Fila de botones de contacto (Sin botón de WhatsApp) -->
+      <div class="ss-contact-list">
+        <a href="mailto:CORREO@EJEMPLO.COM" class="ss-contact-link" aria-label="Escríbenos por correo electrónico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Escríbenos
+        </a>
+        <a href="https://instagram.com/USUARIO" class="ss-contact-link" target="_blank" rel="noopener noreferrer" aria-label="Visita nuestro Instagram (se abre en una pestaña nueva)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          Instagram
+        </a>
+        <a href="#" class="ss-contact-link" target="_blank" rel="noopener noreferrer" aria-label="Visita nuestro canal de YouTube (se abre en una pestaña nueva)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"/></svg>
+          YouTube
+        </a>
+      </div>
+
+      <!-- 4. Línea fina separadora -->
+      <div class="ss-footer-divider" aria-hidden="true"></div>
+
+      <!-- 5. Copyright, Atribución IA y botón Ver FRAGMENTO -->
+      <p class="ss-footer-text">&copy; 2026 Sun Set Studios. Producción de FRAGMENTO.</p>
+      <span class="ss-ai-credit">// Sitio desarrollado con la asistencia de Inteligencia Artificial</span>
+      <a href="index.html" class="ss-footer-link">Ver FRAGMENTO →</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
