@@ -295,7 +295,10 @@ body:not(.ss-loading) #ss-bg-sunset {
   top: 0;
   right: -320px;
   width: 300px;
+  max-width: 85vw;
   height: 100vh;
+  height: 100dvh;
+  overflow-y: auto;
   background: var(--ss-negro);
   border-left: 1px solid rgba(234, 172, 91, 0.3);
   padding: 40px 24px;
@@ -958,6 +961,10 @@ body.ss-spot-ready .ss-member-row.ss-lit .ss-viewfinder {
     transform: translateY(0);
   }
   .ss-photo-frame { max-width: 100%; height: 380px; }
+  .ss-watermark {
+    top: -18px;
+    font-size: clamp(1.3rem, 5vw, 2.2rem);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1015,7 +1022,7 @@ body.ss-spot-ready .ss-member-row.ss-lit .ss-viewfinder {
 
 .ss-filmstrip-viewport {
   position: relative;
-  width: 100vw;
+  width: 100%;
   background-color: #0a0810;
   border-top: 2px solid rgba(234, 172, 91, 0.3);
   border-bottom: 2px solid rgba(234, 172, 91, 0.3);
@@ -1264,7 +1271,6 @@ body.ss-spot-ready .ss-member-row.ss-lit .ss-viewfinder {
   color: var(--ss-sol);
   letter-spacing: 2px;
   margin-bottom: 8px;
-
 }
 
 .ss-lightbox-title {
@@ -1316,6 +1322,7 @@ body.ss-spot-ready .ss-member-row.ss-lit .ss-viewfinder {
     grid-template-columns: 1fr;
     padding: 20px;
     max-height: 90vh;
+    max-height: 90dvh;
     overflow-y: auto;
   }
   .ss-lightbox-media {
@@ -1588,11 +1595,11 @@ body.ss-spot-ready .ss-member-row.ss-lit .ss-viewfinder {
 
 @media (max-width: 600px) {
   .ss-tools-grid {
-    gap: 24px;
-    max-width: 320px;
+    gap: 16px;
+    max-width: 330px;
   }
   .ss-tool-tag {
-    flex: 0 0 calc(33.333% - 16px);
+    flex: 0 0 calc((100% - 32px) / 3);
   }
   .ss-tool-logo {
     width: 64px;
