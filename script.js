@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
               const hrs = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
               const mins = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
               const secs = String(totalSeconds % 60).padStart(2, '0');
-              timeDisplay.textContent = `${hrs}:${mins}:${secs}`;
+              timeTime.textContent = `${hrs}:${mins}:${secs}`;
             }, 1000);
           }
         }
@@ -448,7 +448,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bodyEl.style.position = '';
     bodyEl.style.top = '';
     bodyEl.style.width = '';
-    window.scrollTo(0, scrollPositionBeforeOpen);
+    window.scrollTo({ top: scrollPositionBeforeOpen, behavior: 'instant' });
     bodyEl.classList.remove('ss-lightbox-open');
 
     if (lastFocusedElement) {
